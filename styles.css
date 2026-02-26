@@ -1,0 +1,84 @@
+:root {
+	font-family: Figtree, sans-serif;
+	--black-color: #111111;
+	--white-color: #ffffff;
+	--yellow-color: #f4d04e;
+	--gray-color: #6b6b6b;
+}
+
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+body {
+	height: 100dvh;
+	background-color: var(--yellow-color);
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.main-container {
+	display: flex;
+	flex-direction: column;
+	gap: 24px;
+	width: 336px;
+	height: min-content;
+	background-color: var(--white-color);
+	border-radius: 20px;
+	padding: 24px;
+	box-shadow: 8px 8px 0 0 var(--black-color);
+}
+
+.illustration {
+	width: 100%;
+	border-radius: 10px;
+}
+
+.content {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	gap: 12px;
+}
+
+.content__learning-tag {
+	font-weight: 800;
+	font-size: 14px;
+	background-color: var(--yellow-color);
+	display: inline;
+	width: max-content;
+	height: max-content;
+	padding: 4px 12px;
+	border-radius: 4px;
+}
+
+.content__title {
+	color: var(--black-color);
+	font-size: 24px;
+	font-weight: 800;
+}
+
+.content__title:hover {
+	color: #f4d04e;
+	cursor: pointer;
+}
+
+.content__description {
+	color: var(--gray-color);
+	font-size: 16px;
+}
+
+.profile {
+	display: flex;
+	gap: 12px;
+	align-items: center;
+	font-weight: 800;
+}
+
+.profile__avatar {
+	width: 32px;
+	height: 32px;
+}
